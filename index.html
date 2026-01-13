@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VAT CALCULATOR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>VAT Calculator</h1>
+
+        <label for="amount">Enter Amount :</label><br>
+        <input type="number" id="amount" name="amount" placeholder="e.g 10000">
+        <br><br>
+        <input type="radio" name="customizedVatOrNot" value="1" style="width:18px; height:18px;">&nbsp;Use 7.5% for VAT &nbsp; &nbsp;<input type="radio" name="customizedVatOrNot" value="2" style="width:18px; height:18px;">&nbsp;Use different percentage
+        <div id="differentVatId"></div>
+        <br><br>
+        <button onclick="calculateVAT()">Calculate VAT</button>
+
+        <div class="result">
+            <p id="vatAmount"></p>
+            <p id="totalAmount"></p>
+            <p id="errorMessage" class="error"></p>
+        </div>
+    </div>
+
+    <script src="jQuery.min.js"></script>
+    <script src="jQuery3.3.1.js"></script>
+    <script src="vatScript.js"></script>
+</body>
+</html>
